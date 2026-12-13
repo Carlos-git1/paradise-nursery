@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4332"/>
+      <stop offset="55%" stop-color="#2d6a4f"/>
+      <stop offset="100%" stop-color="#081c15"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#95d5b2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1b4332" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g fill="#40916c" opacity="0.45">
+    <ellipse cx="140" cy="760" rx="220" ry="300"/>
+    <ellipse cx="420" cy="780" rx="260" ry="260"/>
+    <ellipse cx="820" cy="770" rx="280" ry="290"/>
+    <ellipse cx="1100" cy="750" rx="220" ry="310"/>
+  </g>
+  <g fill="#52b788" opacity="0.35">
+    <path d="M80 800 C60 550 180 420 260 320 C240 480 220 640 200 800 Z"/>
+    <path d="M1120 800 C1140 540 1000 410 930 300 C950 470 980 640 1010 800 Z"/>
+    <path d="M550 800 C540 600 600 480 650 380 C660 520 670 660 660 800 Z"/>
+  </g>
+  <g fill="#d8f3dc" opacity="0.2">
+    <circle cx="240" cy="180" r="4"/>
+    <circle cx="520" cy="120" r="3"/>
+    <circle cx="880" cy="210" r="5"/>
+    <circle cx="1010" cy="140" r="3"/>
+    <circle cx="380" cy="260" r="2.5"/>
+  </g>
+</svg>
