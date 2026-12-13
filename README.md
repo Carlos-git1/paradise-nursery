@@ -15,7 +15,7 @@ Aplicación web front-end de comercio electrónico para **Paradise Nursery**, un
 ```text
 paradise-nursery/
 ├── public/
-│   └── images/           # Ilustraciones SVG de plantas y fondo
+│   └── images/           # Ilustraciones JPG de plantas y fondo SVG
 ├── src/
 │   ├── AboutUs.jsx       # Información sobre Paradise Nursery
 │   ├── App.css           # Estilos e imagen de fondo de la página de inicio
