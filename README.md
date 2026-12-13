@@ -31,21 +31,3 @@ paradise-nursery/
 ├── package.json
 └── vite.config.js
 ```
-
-## Instalación y ejecución local
-
-```bash
-npm install
-npm run dev
-```
-
-## Despliegue en GitHub Pages
-
-1. Sube este repositorio a GitHub.
-2. Ejecuta:
-
-```bash
-npm run deploy
-```
-
-3. En la configuración del repositorio en GitHub (**Settings > Pages**), selecciona la rama `gh-pages` como fuente.
